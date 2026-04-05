@@ -106,5 +106,5 @@ Optimize stock levels based on demand trends.
 
 ### 6.	Screenshots / Demos
 Show what the dashboard looks like.
-Example: ![Dashboard Preview]
+Example: ![Dashboard Preview](https://github.com/anchalsingh19358-afk/BlinkIt-Dashboard/blob/main/Blinkit%20Dashboard.pbix)
 
